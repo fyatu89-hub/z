@@ -1,0 +1,5 @@
+{
+  "name": "SwiftCart22",
+  "description": "A lightweight and responsive e-commerce platform built with React and Tailwind CSS. It features a storefront, product pages with direct payment, and an admin dashboard to manage orders.",
+  "requestFramePermissions": []
+}
